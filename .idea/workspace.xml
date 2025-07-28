@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="84fe4ec6-83c4-4211-ad67-d81b1c843c0c" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/electric/frontend/postcss.config.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/electric/frontend/public/Logo.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/electric/frontend/src/App.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/electric/frontend/src/components/Navbar.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/electric/frontend/src/components/ProtectedRoute.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/electric/frontend/src/pages/Config.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/electric/frontend/src/pages/Dashboard.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/electric/frontend/src/pages/ElectricBillCalculator.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/electric/frontend/src/pages/InputUsage.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/electric/frontend/src/pages/LandingPage.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/electric/frontend/src/pages/Login.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/electric/frontend/src/pages/MyUsage.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/electric/frontend/src/services/api.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/electric/frontend/tailwind.config.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/electric/frontend/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/electric/frontend/package-lock.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/electric/frontend/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/electric/frontend/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/electric/frontend/public/favicon.ico" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/electric/frontend/public/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/electric/frontend/public/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/electric/frontend/public/logo192.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/electric/frontend/public/logo512.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/electric/frontend/src/App.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/electric/frontend/src/App.test.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/electric/frontend/src/index.css" beforeDir="false" afterPath="$PROJECT_DIR$/electric/frontend/src/index.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/electric/frontend/src/index.js" beforeDir="false" afterPath="$PROJECT_DIR$/electric/frontend/src/index.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/electric/frontend/src/logo.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/electric/frontend/src/reportWebVitals.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/electric/frontend/src/setupTests.js" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/electric/frontend" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8
+}</component>
+  <component name="ProjectId" id="30IuuSjEdc2g3LGXHOdbeJ568Ty" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.ElectricApplication.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RequestMappingsPanelOrder0&quot;: &quot;0&quot;,
+    &quot;RequestMappingsPanelOrder1&quot;: &quot;1&quot;,
+    &quot;RequestMappingsPanelWidth0&quot;: &quot;75&quot;,
+    &quot;RequestMappingsPanelWidth1&quot;: &quot;75&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;Spring Boot.ElectricApplication.executor&quot;: &quot;Run&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/quoca/Downloads/electric&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Project&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;settings.sync&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RunManager" selected="Spring Boot.ElectricApplication">
+    <configuration name="ElectricApplication" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.devteria.electric.ElectricApplication" />
+      <module name="electric" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.devteria.electric.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ElectricApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="electric" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.devteria.electric.ElectricApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.ElectricApplication" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-fbdcb00ec9e3-intellij.indexing.shared.core-IU-251.26927.53" />
+        <option value="bundled-js-predefined-d6986cc7102b-09060db00ec0-JavaScript-IU-251.26927.53" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="84fe4ec6-83c4-4211-ad67-d81b1c843c0c" name="Changes" comment="" />
+      <created>1753327630503</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1753327630503</updated>
+      <workItem from="1753327631725" duration="306000" />
+      <workItem from="1753327986944" duration="1078000" />
+      <workItem from="1753329166907" duration="10817000" />
+      <workItem from="1753407462146" duration="12500000" />
+      <workItem from="1753498893722" duration="318000" />
+      <workItem from="1753674580236" duration="13005000" />
+      <workItem from="1753701650819" duration="1010000" />
+      <workItem from="1753711043054" duration="1679000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
+  </component>
+</project>
