@@ -1,0 +1,34 @@
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/electric
+    username: root
+    password: root
+
+  jpa:
+    hibernate:
+      ddl-auto: none
+    show-sql: true
+
+  mvc:
+    pathmatch:
+      matching-strategy: ant_path_matcher
+
+jwt:
+  secret: LLtr4eNZQ81PjFfj0hUyR3SenppLYv9QhVaR7hiX1DdJ26hDZ57HjJQRACQ0gX75
+  expiration: 3600000
+
+logging:
+  level:
+    org:
+      springframework:
+        security: DEBUG
+
+server:
+  error:
+    include-message: always
+    include-stacktrace: always
+
+
+  jpa:
+    hibernate:
+      ddl-auto: update
