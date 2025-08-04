@@ -26,25 +26,25 @@ public class ElectricityService {
     private final UserService userService;
 
     // Ct tính giá điện
-    public double calculate(int kwh) {
-        List<TierConfig> tiers = tierRepository.findAll();
-        if (tiers.isEmpty()) {
-            throw new IllegalStateException("Chưa cấu hình bảng giá điện");
+    public double calculate(int kwh) { // nhận vào kwh 
+        List<TierConfig> tiers = tierRepository.findAll(); // DL cấu hình TierConfig trong DB
+        if (tiers.isEmpty()) { // Thiết lập bảo vệ cho hệ thống
+            throw new IllegalStateException("Chưa cấu hình bảng giá điện"); // nếu ko có số điện cấu hình trong db ->ném exception -> controller trả lỗi 500
         }
 
-        double price = 0;
-        for (TierConfig tier : tiers) {
-            int min = tier.getMin();
-            int max = tier.getMax() == null ? Integer.MAX_VALUE : tier.getMax();
+        double price = 0; // khởi tạo biến price để lưu tổng tiền điện tích lũy 
+        for (TierConfig tier : tiers) { //Lặp qua từng cấu hình bậc điện
+            int min = tier.getMin(); // Lấy giới hạn min của bậc 
+            int max = tier.getMax() == null ? Integer.MAX_VALUE : tier.getMax(); // Cho phép bậc cuối không có giới hạn trên
 
-            if (kwh <= min) continue;
+            if (kwh <= min) continue; // Nếu chưa đến bậc này thì bỏ qua
 
-            int used = Math.min(kwh, max) - min;
-            price += used * tier.getPrice();
+            int used = Math.min(kwh, max) - min; // 	Tính số điện nằm trong bậc hiện tại
+            price += used * tier.getPrice(); // 	Cộng tiền điện cho bậc này
 
-            if (kwh <= max) break;
+            if (kwh <= max) break; // Nếu đã tính xong tất cả số điện thì thoát
         }
-        return price;
+        return price; // trả về kq cuối cùng 
     }
 
     //  Tính tiền từ số điện đã nhập, dùng trong Controller nếu cần
